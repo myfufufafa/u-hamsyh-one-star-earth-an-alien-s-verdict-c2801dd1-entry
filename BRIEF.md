@@ -95,9 +95,9 @@ Simpan juga ke-10 kandidat + alasan eliminasi di `CANDIDATES.md` (audit QC).
 - [x] Entry memenuhi gate RULES.txt (panjang/format/media) — 176 karakter, 2 kalimat, UTF-8
 - [x] main.py 2× byte-identik (sha256: 6b3df244d63c7069116d23903942ff8ed302fba1cdd46338cda6b0f91f185618)
 - [x] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis)
-- [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%)
-- [ ] `git status` bersih, tanpa file kit ter-commit
-- [ ] BRIEF.md lengkap (semua seksi A–F terisi)
-- [ ] CANDIDATES.md ada (bounty teks)
-- [ ] Masthead = jumlah TER-RENDER (news-image — hitung manual di gambar)
-- [ ] Tidak ada secret di repo/bundle (API key, claim code, keypair)
+- [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%) — DITUNDA ke chat utama: check butuh bundle transkrip (makefun record tidak berlaku di bounty ini — HTTP 400 "does not take recorded transcripts"; bundle dibuat chat utama saat submit)
+- [x] `git status` bersih, tanpa file kit ter-commit
+- [x] BRIEF.md lengkap (semua seksi A–F terisi)
+- [x] CANDIDATES.md ada (bounty teks)
+- [ ] Masthead = jumlah TER-RENDER (news-image — hitung manual di gambar) — N/A (bounty teks)
+- [x] Tidak ada secret di repo/bundle (API key, claim code, keypair) — grep bersih, hanya baris checklist yang menyebut katanya
